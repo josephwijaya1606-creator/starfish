@@ -1,5 +1,0 @@
-// https://www.w3.org/TR/SVG11/struct.html#InterfaceSVGTextElement
-interface SVGTextElement : SVGElement {
-  readonly attribute SVGAnimatedLengthList x;
-  readonly attribute SVGAnimatedLengthList y;
-};

@@ -1,7 +1,0 @@
-// https://drafts.csswg.org/cssom/#the-linkstyle-interface
-
-[PartialInterface,
- NoInterfaceObject]
-interface LinkStyle {
-  readonly attribute StyleSheet? sheet;
-};

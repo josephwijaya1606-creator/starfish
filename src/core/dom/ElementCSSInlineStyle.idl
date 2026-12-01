@@ -1,7 +1,0 @@
-// https://drafts.csswg.org/cssom/#elementcssinlinestyle
-
-[PartialInterface,
- NoInterfaceObject]
-interface ElementCSSInlineStyle {
-  [Rename=inlineStyle, PutForwards=cssText, SameObject] attribute CSSStyleDeclaration style;
-};

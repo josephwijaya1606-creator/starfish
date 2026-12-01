@@ -1,8 +1,0 @@
-// https://html.spec.whatwg.org/multipage/interaction.html#elementcontenteditable
-
-[PartialInterface,
- NoInterfaceObject]
-interface ElementContentEditable {
-  [RaisesException, CEReactions] attribute DOMString contentEditable;
-  readonly attribute boolean isContentEditable;
-};

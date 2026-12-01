@@ -1,8 +1,0 @@
-// https://html.spec.whatwg.org/#htmlheadingelement
-
-[HTMLConstructor]
-interface HTMLHeadingElement : HTMLElement {
-  // also has obsolete members
-
-  [CEReactions] attribute DOMString align;
-};

@@ -1,7 +1,0 @@
-// https://html.spec.whatwg.org/multipage/image-maps.html#the-map-element
-[Exposed=Window,
- HTMLConstructor]
-interface HTMLMapElement : HTMLElement {
-    [CEReactions, Rename=nameAttr] attribute DOMString name;
-    [SameObject] readonly attribute HTMLCollection areas;
-};

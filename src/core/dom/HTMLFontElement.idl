@@ -1,8 +1,0 @@
-// https://html.spec.whatwg.org/#htmlfontelement
-
-[HTMLConstructor]
-interface HTMLFontElement : HTMLElement {
-    [CEReactions] attribute DOMString color;
-    [Unimplemented, CEReactions] attribute DOMString face;
-    [CEReactions] attribute DOMString size;
-};

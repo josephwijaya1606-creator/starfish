@@ -1,9 +1,0 @@
-// https://html.spec.whatwg.org/#the-legend-element
-
-[HTMLConstructor]
-interface HTMLLegendElement : HTMLElement {
-  readonly attribute HTMLFormElement? form;
-
-  // https://html.spec.whatwg.org/#HTMLLegendElement-partial
-  [CEReactions, Reflect] attribute DOMString align;
-};
