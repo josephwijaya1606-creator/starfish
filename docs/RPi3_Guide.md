@@ -1,7 +1,7 @@
 # Raspberry Pi 3 Setup Guide
 
 This guide shows you how to run Minimized Web Engine (MWE) on
-Raspberry Pi 3 (RPi3) running Tizen 4.0. This guide is tested on Ubuntu 16.04.
+Raspberry Pi 3 (RPi3) ruinning Tizen 4.0. This guide is tested on Ubuntu 16.04.
 
 ## Setup Tizen 4.0 on RPi3
 
