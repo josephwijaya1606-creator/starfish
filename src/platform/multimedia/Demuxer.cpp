@@ -25,7 +25,7 @@
 #include <cstddef>
 #include <type_traits>
 
-namespace Starfish {
+namespace Starfishd {
 
 static_assert(std::is_trivially_destructible<MediaPacket>::value,
               "MediaPacket must stay trivially destructible for "
