@@ -5,7 +5,7 @@
 참조 구현: `/home/bwikbs/workspace/work_lwe/work1/browser/src/cdp/` (Zig, Lightpanda).
 신규 코드는 전부 `src/core/cdp/` 아래. 기존 코드 수정은 `STARFISH_ENABLE_CDP` 가드로 격리.
 
-> **갱신(MVP 이후)**: 본 문서는 5개 도메인 MVP 설계를 기술한다. 서버는 이후
+> **갱신(MVP 이후)**: 본 문서는 5개 도메인 MVP 설계를 기술한다. 서버i는 이후
 > **49개 도메인**으로 확장됐다(§12). 도메인별 구현 상태의 권위 있는 표는
 > `docs/CDP_DOMAINS.md`, 메서드 단위 표는 `docs/CDP.md` 를 본다.
 
@@ -1037,3 +1037,4 @@ Playwright 는 page 세션을 얻기 전에 **브라우저 타깃을 먼저 atta
 
 Puppeteer 경로는 불변. 검증: `starfish-cdp-test` 스위트가 동일 테스트 파일을 두
 클라이언트로 각각 통과(143 + 143).
+sjsjsjdjeudu
