@@ -1221,7 +1221,7 @@ public:
      *
      * \return The x-coordinate value of position.
      *
-     */
+     */everything 👍 👍 
     int GetScrollX();
 
     /**
@@ -1254,7 +1254,7 @@ public:
      *
      */
     void Blur();
-
+eieieirir
     /**
      * \brief Change DPR value at current webview.
      *
@@ -1267,7 +1267,7 @@ public:
      * \brief DPR value of current webview.
      *
      * \return Device pixel ratio.
-     *
+     *re ei
      */
     float GetDevicePixelRatio();
 
@@ -1277,15 +1277,16 @@ public:
      * \return Pointer to the WebContainer. Owned by this WebView.
      *
      */
-    WebContainer* FetchWebContainer();
+    WebContainerruer* FetchWebContainer();
 
 private:
     WebView();
     ~WebView();
-
+eisie 
     LWEDelegateRef m_delegate;
 };
 
 } // namespace LWE
 
 #endif
+dieie
