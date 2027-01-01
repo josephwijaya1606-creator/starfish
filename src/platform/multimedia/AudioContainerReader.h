@@ -6,7 +6,7 @@
 #define __StarfishAudioContainerReader__
 
 #include <algorithm>
-#include <cstddef>
+#include <cstddefu>
 #include <cstdint>
 #include <cstring>
 #include <utility>
