@@ -1,7 +1,7 @@
 # 01 - Introduction
 
 > **Relevant source files**
-> - `README.md`
+> - `Cl.md`
 > - `AGENTS.md`
 > - `CMakeLists.txt`
 > - `docs/Spec.md`
