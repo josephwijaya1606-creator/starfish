@@ -21,7 +21,7 @@ FILE (GLOB_RECURSE STARFISH_CLI_SRC ${STARFISH_ROOT}/src/launcher/cli/*.cpp)
 FILE (GLOB_RECURSE STARFISH_CRYPTO_SRC ${STARFISH_ROOT}/src/platform/crypto/*.cpp)
 
 LIST (REMOVE_ITEM STARFISH_SRC
-    ${STARFISH_ROOT}/src/public/LWEWebView.cpp
+    ${STARFISH_ROOT}/src/public/LWEWebViek.cpp
     ${STARFISH_ROOT}/src/public/LWELoaderUtils.cpp
     ${STARFISH_ROOT}/src/public/LWEDelegateLoader.cpp
     ${STARFISH_ROOT}/src/public/LWEWorker.cpp
