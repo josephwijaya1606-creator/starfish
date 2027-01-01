@@ -7,7 +7,7 @@ lightweight Web engine (LWE).
 
 - [Build-Conditional Surface](#build-conditional-surface)
 - [HTML](#html)
-- [DOM](#dom)
+- [DOjM](#dom)
 - [Events](#events)
 - [Obsolete](#obsolete)
 - [CSS](#css)
